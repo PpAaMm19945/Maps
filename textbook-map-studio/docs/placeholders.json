@@ -1,0 +1,893 @@
+[
+  {
+    "file": "src/content/my-first-textbook/chapter_01/chapters/Chapter_01.md",
+    "line": 72,
+    "type": "CHART",
+    "raw": "[CHART: Charter of Nations – Noah → Ham → Cush/Mizraim/Phut/Canaan.]",
+    "context": "[CHART: Charter of Nations – Noah → Ham → Cush/Mizraim/Phut/Canaan.]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_01/chapters/Chapter_01.md",
+    "line": 167,
+    "type": "MAP",
+    "raw": "[MAP: Post-Babel dispersion showing Shem, Ham, Japheth; highlight Mizraim, Cush, Phut.]",
+    "context": "[MAP: Post-Babel dispersion showing Shem, Ham, Japheth; highlight Mizraim, Cush, Phut.] [TIMELINE: Parallel rows—Biblical Chronology (YEC) vs Conve",
+    "suggested_filename": "public/Photography/chapter_01/post-babel-dispersion-showing-shem-ham-japheth-hig.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_01/chapters/Chapter_01.md",
+    "line": 168,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Parallel rows—Biblical Chronology (YEC) vs Conventional Archaeological Dates.]",
+    "context": "showing Shem, Ham, Japheth; highlight Mizraim, Cush, Phut.] [TIMELINE: Parallel rows—Biblical Chronology (YEC) vs Conventional Archaeological Dates.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_01/section_2.md",
+    "line": 17,
+    "type": "CHART",
+    "raw": "[CHART: Charter of Nations – Noah → Ham → Cush/Mizraim/Phut/Canaan.]",
+    "context": "[CHART: Charter of Nations – Noah → Ham → Cush/Mizraim/Phut/Canaan.]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_01/section_4.md",
+    "line": 5,
+    "type": "MAP",
+    "raw": "[MAP: Post-Babel dispersion showing Shem, Ham, Japheth; highlight Mizraim, Cush, Phut.]",
+    "context": "[MAP: Post-Babel dispersion showing Shem, Ham, Japheth; highlight Mizraim, Cush, Phut.] [TIMELINE: Parallel rows—Biblical Chronology (YEC) vs Conve",
+    "suggested_filename": "public/Photography/chapter_01/post-babel-dispersion-showing-shem-ham-japheth-hig.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_01/section_4.md",
+    "line": 6,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Parallel rows—Biblical Chronology (YEC) vs Conventional Archaeological Dates.]",
+    "context": "showing Shem, Ham, Japheth; highlight Mizraim, Cush, Phut.] [TIMELINE: Parallel rows—Biblical Chronology (YEC) vs Conventional Archaeological Dates.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 7,
+    "type": "MAP",
+    "raw": "[MAP: Ancient Egypt — show Upper & Lower Egypt, Memphis, Thebes, Nile Delta, Sinai Peninsula, major trade routes; label Nile flow direction; include scale and key cities.]",
+    "context": "[MAP: Ancient Egypt — show Upper & Lower Egypt, Memphis, Thebes, Nile Delta, Sinai Peninsula, major trade routes; label Nile flow direction; include scale and key cities.]",
+    "suggested_filename": "public/Photography/chapter_02/ancient-egypt-show-upper-lower-egypt-memphis-thebe.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 11,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Egyptian Periods — rows: Biblical Chronology (YEC) vs Conventional Archaeological Dates. Periods: Predynastic, Old Kingdom, Middle Kingdom, Second Intermediate (Hyksos), New Kingdom, Late Period, Hellenistic. Include short captions and a 2-line classroom note: 'How to reconcile dates for discussion'.]",
+    "context": "[TIMELINE: Egyptian Periods — rows: Biblical Chronology (YEC) vs Conventional Archaeological Dates. Periods: Predynastic, Old Kingdom, Middle Kingdom, Second Intermediate (Hyksos), New Kingdom, Late Period, Hellenistic. Include short captions and a 2-line classroom note: 'How to reconcile dates for discussion'.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 26,
+    "type": "CASE",
+    "raw": "[CASE: Narmer Palette — 200–300 words]",
+    "context": "[CASE: Narmer Palette — 200–300 words] ***",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 28,
+    "type": "EXCERPT",
+    "raw": "[EXCERPT: Narmer Palette inscription — up to 60 words]",
+    "context": "*** **What it evidences:** The Narmer Palette is a ceremonial shield-shaped stone palette, discovered in 1898, that depicts King Narmer’s victory and the unification of Egypt. On one side, Narmer is shown wearing the White Crown of Upper Egypt while striking down an enemy. On the other, he wears the Red Crown of Lower Egypt, symbolizing his rule over both lands. The artwork provides the earliest known depiction of an Egyptian king by name and visually establishes the foundational political ideology of the pharaonic state: a single ruler who maintains order through military might. [EXCERPT: Narmer Palette inscription — up to 60 words].",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 34,
+    "type": "CITATION",
+    "raw": "[CITATION: Hawass, Zahi A. *The Treasures of the Pyramids*. White Star Publishers, 2003.]",
+    "context": "*** [CITATION: Hawass, Zahi A. *The Treasures of the Pyramids*. White Star Publishers, 2003.]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 61,
+    "type": "CASE",
+    "raw": "[CASE: Ipuwer Papyrus (label contested) — 200–300 words]",
+    "context": "[CASE: Ipuwer Papyrus (label contested) — 200–300 words] ***",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 69,
+    "type": "CITATION",
+    "raw": "[CITATION: Lichtheim, Miriam. *Ancient Egyptian Literature, Volume I: The Old and Middle Kingdoms*. University of California Press, 1975.]",
+    "context": "*** [CITATION: Lichtheim, Miriam. *Ancient Egyptian Literature, Volume I: The Old and Middle Kingdoms*. University of California Press, 1975.]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 196,
+    "type": "CASE",
+    "raw": "[CASE: Rosetta Stone — 200–300 words]",
+    "context": "[CASE: Rosetta Stone — 200–300 words] ***",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 204,
+    "type": "CITATION",
+    "raw": "[CITATION: Parkinson, Richard. *Cracking Codes: The Rosetta Stone and Decipherment*. University of California Press, 1999.]",
+    "context": "*** [CITATION: Parkinson, Richard. *Cracking Codes: The Rosetta Stone and Decipherment*. University of California Press, 1999.]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_02/chapters/Chapter_02.md",
+    "line": 208,
+    "type": "CASE",
+    "raw": "[CASE: Septuagint — 200–300 words]",
+    "context": "[CASE: Septuagint — 200–300 words] ***",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 23,
+    "type": "MAP",
+    "raw": "[MAP: North Africa — show relative to Egypt, label Libya, Numidia, Mauretania, Atlas Mtns, key early sites]",
+    "context": "[MAP: North Africa — show relative to Egypt, label Libya, Numidia, Mauretania, Atlas Mtns, key early sites]",
+    "suggested_filename": "public/Photography/chapter_03/north-africa-show-relative-to-egypt-label-libya-nu.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 49,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Saharan rock art — cattle herding scene description]",
+    "context": "[IMAGE_PLACEHOLDER: Saharan rock art — cattle herding scene description]",
+    "suggested_filename": "public/Photography/chapter_03/saharan-rock-art-cattle-herding-scene-description.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 76,
+    "type": "CHART",
+    "raw": "[CHART: Egypt & Phut — trade, warfare, cultural exchange]",
+    "context": "[CHART: Egypt & Phut — trade, warfare, cultural exchange]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 104,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Punic Wars — list key dates/events]",
+    "context": "[TIMELINE: Punic Wars — list key dates/events]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 133,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Roman ruins in North Africa — e.g. Leptis Magna description]",
+    "context": "[IMAGE_PLACEHOLDER: Roman ruins in North Africa — e.g. Leptis Magna description]",
+    "suggested_filename": "public/Photography/chapter_03/roman-ruins-in-north-africa-eg-leptis-magna-descri.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 161,
+    "type": "MAP",
+    "raw": "[MAP: Christian North Africa — show key cities, e.g. Hippo, Carthage, Alexandria]",
+    "context": "[MAP: Christian North Africa — show key cities, e.g. Hippo, Carthage, Alexandria]",
+    "suggested_filename": "public/Photography/chapter_03/christian-north-africa-show-key-cities-eg-hippo-ca.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 185,
+    "type": "CHART",
+    "raw": "[CHART: Vandal impact — political, economic, religious]",
+    "context": "[CHART: Vandal impact — political, economic, religious]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/chapters/Chapter_03.md",
+    "line": 213,
+    "type": "MAP",
+    "raw": "[MAP: Islamic conquest of North Africa]",
+    "context": "[MAP: Islamic conquest of North Africa]",
+    "suggested_filename": "public/Photography/chapter_03/islamic-conquest-of-north-africa.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/sections/03_western_kingdoms.md",
+    "line": 7,
+    "type": "MAP",
+    "raw": "[MAP: Garamantian kingdom — show Fezzan oasis network (Garamantes centers), foggara/qanat locations, trans-Saharan trade routes to Sahara and Sahel, major caravan endpoints (Tassili, Niger bend). Label archaeological site clusters (e.g., Germa), indicate desert zones.]",
+    "context": "[MAP: Garamantian kingdom — show Fezzan oasis network (Garamantes centers), foggara/qanat locations, trans-Saharan trade routes to Sahara and Sahel, major caravan endpoints (Tassili, Niger bend). Label archaeological site clusters (e.g., Germa), indicate desert zones.]",
+    "suggested_filename": "public/Photography/chapter_03/garamantian-kingdom-show-fezzan-oasis-network-gara.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/sections/03_western_kingdoms.md",
+    "line": 39,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Garamantes → Libyan Dynasties → Carthage → Numidia & Mauretania → Rome — include dates (conventional estimates) in top row and modern biblical tags in bottom row where relevant. Add short captions and a 2-line classroom note: 'How to weigh conventional dates with Scripture'.]",
+    "context": "[TIMELINE: Garamantes → Libyan Dynasties → Carthage → Numidia & Mauretania → Rome — include dates (conventional estimates) in top row and modern biblical tags in bottom row where relevant. Add short captions and a 2-line classroom note: 'How to weigh conventional dates with Scripture'.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/sections/05_western_lands.md",
+    "line": 11,
+    "type": "MAP",
+    "raw": "[MAP: Carthaginian maritime empire — show core Phoenician homeland (Tyre), Carthage location, major Mediterranean trade routes, outposts (Sicily, Sardinia, Iberia), typical voyage ranges, and key ports. Include legend and scale.]",
+    "context": "[MAP: Carthaginian maritime empire — show core Phoenician homeland (Tyre), Carthage location, major Mediterranean trade routes, outposts (Sicily, Sardinia, Iberia), typical voyage ranges, and key ports. Include legend and scale.]",
+    "suggested_filename": "public/Photography/chapter_03/carthaginian-maritime-empire-show-core-phoenician-.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_03/sections/07_numidia_mauretania.md",
+    "line": 7,
+    "type": "MAP",
+    "raw": "[MAP: Numidia & Mauretania — show boundaries (approx.), main cities (Cirta/Constantine? label historical name), relation and routes to Roman provinces, maritime ports, and major battle sites vs Rome. Include Roman provincial lines ca. 2nd–1st c. BCE/CE.]",
+    "context": "[MAP: Numidia & Mauretania — show boundaries (approx.), main cities (Cirta/Constantine? label historical name), relation and routes to Roman provinces, maritime ports, and major battle sites vs Rome. Include Roman provincial lines ca. 2nd–1st c. BCE/CE.]",
+    "suggested_filename": "public/Photography/chapter_03/numidia-mauretania-show-boundaries-approx-main-cit.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/chapters/Chapter_04.md",
+    "line": 43,
+    "type": "MAP",
+    "raw": "[MAP: Upper Nile & Horn — show headwaters, Kerma region, Napata, Meroe, Aksum; label Nile flow, trade routes, key sites (Kerma, Napata, Meroe, Aksum).]",
+    "context": "[MAP: Upper Nile & Horn — show headwaters, Kerma region, Napata, Meroe, Aksum; label Nile flow, trade routes, key sites (Kerma, Napata, Meroe, Aksum).]",
+    "suggested_filename": "public/Photography/chapter_04/upper-nile-horn-show-headwaters-kerma-region-napat.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/chapters/Chapter_04.md",
+    "line": 69,
+    "type": "CHART",
+    "raw": "[CHART: Kerma — urban composition (agriculture, craft, trade) and relations with Egypt]",
+    "context": "[CHART: Kerma — urban composition (agriculture, craft, trade) and relations with Egypt]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/chapters/Chapter_04.md",
+    "line": 100,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Napatan Kush — list c. 1000–591 BC (conventional estimate) and corresponding biblical tags]",
+    "context": "[TIMELINE: Napatan Kush — list c. 1000–591 BC (conventional estimate) and corresponding biblical tags]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/chapters/Chapter_04.md",
+    "line": 128,
+    "type": "MAP",
+    "raw": "[MAP: Meroe & Red Sea trade — show Butana plain, iron ore sites, Red Sea connections to South Arabia]",
+    "context": "[MAP: Meroe & Red Sea trade — show Butana plain, iron ore sites, Red Sea connections to South Arabia]",
+    "suggested_filename": "public/Photography/chapter_04/meroe-red-sea-trade-show-butana-plain-iron-ore-sit.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/chapters/Chapter_04.md",
+    "line": 174,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Aksum coin obverse — include description]",
+    "context": "[IMAGE_PLACEHOLDER: Aksum coin obverse — include description]",
+    "suggested_filename": "public/Photography/chapter_04/aksum-coin-obverse-include-description.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/sections/01_after_babel.md",
+    "line": 15,
+    "type": "MAP",
+    "raw": "[MAP: Upper Nile & Horn — show headwaters, Kerma region, Napata, Meroe, Aksum; label Nile flow, trade routes, key sites (Kerma, Napata, Meroe, Aksum).]",
+    "context": "[MAP: Upper Nile & Horn — show headwaters, Kerma region, Napata, Meroe, Aksum; label Nile flow, trade routes, key sites (Kerma, Napata, Meroe, Aksum).]",
+    "suggested_filename": "public/Photography/chapter_04/upper-nile-horn-show-headwaters-kerma-region-napat.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/sections/02_kerma_and_nubian_kingdoms.md",
+    "line": 15,
+    "type": "CHART",
+    "raw": "[CHART: Kerma — urban composition (agriculture, craft, trade) and relations with Egypt]",
+    "context": "[CHART: Kerma — urban composition (agriculture, craft, trade) and relations with Egypt]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/sections/03_napatan_kush.md",
+    "line": 17,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Napatan Kush — list c. 1000–591 BC (conventional estimate) and corresponding biblical tags]",
+    "context": "[TIMELINE: Napatan Kush — list c. 1000–591 BC (conventional estimate) and corresponding biblical tags]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/sections/04_meroitic_era.md",
+    "line": 17,
+    "type": "MAP",
+    "raw": "[MAP: Meroe & Red Sea trade — show Butana plain, iron ore sites, Red Sea connections to South Arabia]",
+    "context": "[MAP: Meroe & Red Sea trade — show Butana plain, iron ore sites, Red Sea connections to South Arabia]",
+    "suggested_filename": "public/Photography/chapter_04/meroe-red-sea-trade-show-butana-plain-iron-ore-sit.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_04/sections/06_aksumite_rise.md",
+    "line": 17,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Aksum coin obverse — include description]",
+    "context": "[IMAGE_PLACEHOLDER: Aksum coin obverse — include description]",
+    "suggested_filename": "public/Photography/chapter_04/aksum-coin-obverse-include-description.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/ai_audit/ai_audit_report.md",
+    "line": 32,
+    "type": "ASSET",
+    "raw": "[ASSET: Description]",
+    "context": "The following visual assets need to be created by the design team. Placeholders have been inserted in the `Chapter_05.md` file in the format `[ASSET: Description]`.",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/chapters/Chapter_05.md",
+    "line": 23,
+    "type": "MAP",
+    "raw": "[MAP: Roman North Africa — show Africa Proconsularis, Numidia, Mauretania Caesariensis/Tingitana, Cyrenaica; mark Carthage, Hippo, Cirta, Tingis; indicate grain-producing regions and major ports.]",
+    "context": "[MAP: Roman North Africa — show Africa Proconsularis, Numidia, Mauretania Caesariensis/Tingitana, Cyrenaica; mark Carthage, Hippo, Cirta, Tingis; indicate grain-producing regions and major ports.]",
+    "suggested_filename": "public/Photography/chapter_05/roman-north-africa-show-africa-proconsularis-numid.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/chapters/Chapter_05.md",
+    "line": 25,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Roman Africa — rows: Conventional Dates vs Biblical tags (if any); include key events 30 BC → 700 AD.]",
+    "context": "[TIMELINE: Roman Africa — rows: Conventional Dates vs Biblical tags (if any); include key events 30 BC → 700 AD.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/chapters/Chapter_05.md",
+    "line": 73,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Perpetua & Felicitas manuscript excerpt image description]",
+    "context": "[IMAGE_PLACEHOLDER: Perpetua & Felicitas manuscript excerpt image description]",
+    "suggested_filename": "public/Photography/chapter_05/perpetua-felicitas-manuscript-excerpt-image-descri.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/sections/01_africa_under_roman_dominion.md",
+    "line": 5,
+    "type": "MAP",
+    "raw": "[MAP: Roman North Africa — show Africa Proconsularis, Numidia, Mauretania Caesariensis/Tingitana, Cyrenaica; mark Carthage, Hippo, Cirta, Tingis; indicate grain-producing regions and major ports.]",
+    "context": "[MAP: Roman North Africa — show Africa Proconsularis, Numidia, Mauretania Caesariensis/Tingitana, Cyrenaica; mark Carthage, Hippo, Cirta, Tingis; indicate grain-producing regions and major ports.]",
+    "suggested_filename": "public/Photography/chapter_05/roman-north-africa-show-africa-proconsularis-numid.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/sections/01_africa_under_roman_dominion.md",
+    "line": 7,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Roman Africa — rows: Conventional Dates vs Biblical tags (if any); include key events 30 BC → 700 AD.]",
+    "context": "[TIMELINE: Roman Africa — rows: Conventional Dates vs Biblical tags (if any); include key events 30 BC → 700 AD.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_05/sections/03_conflict_with_roman_authority.md",
+    "line": 17,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Perpetua & Felicitas manuscript excerpt image description]",
+    "context": "[IMAGE_PLACEHOLDER: Perpetua & Felicitas manuscript excerpt image description]",
+    "suggested_filename": "public/Photography/chapter_05/perpetua-felicitas-manuscript-excerpt-image-descri.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/ai_audit/ai_audit_report.md",
+    "line": 25,
+    "type": "MAP",
+    "raw": "[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]",
+    "context": "* **List of Required Images:** 1. `[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]` 2. `[IMAGE_PLACEHOLDER: Sera",
+    "suggested_filename": "public/Photography/chapter_06/roman-egypt-alexandria-fayum-thebes-nile-valley-ma.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/ai_audit/ai_audit_report.md",
+    "line": 26,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Serapeum / Temple of Philae — show pagan architecture with later Christian reuse]",
+    "context": "1. `[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]` 2. `[IMAGE_PLACEHOLD",
+    "suggested_filename": "public/Photography/chapter_06/serapeum-temple-of-philae-show-pagan-architecture-.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/ai_audit/ai_audit_report.md",
+    "line": 27,
+    "type": "MAP",
+    "raw": "[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's hermitage near Red Sea; show pilgrimage routes]",
+    "context": "2. `[IMAGE_PLACEHOLDER: Serapeum / Temple of Philae — show pagan architecture with later Christian reuse]` 3. `[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's h",
+    "suggested_filename": "public/Photography/chapter_06/egyptian-desert-monasticism-nitria-scetis-kellia-a.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/ai_audit/ai_audit_report.md",
+    "line": 28,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus (431), Chalcedon (451); tag dates as (conventional estimate)]",
+    "context": "3. `[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's hermitage near Red Sea; show pilgrimage routes]` 4. `[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus ",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/ai_audit/ai_audit_report.md",
+    "line": 29,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Coptic manuscript — show distinctive Coptic script and art style]",
+    "context": "4. `[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus (431), Chalcedon (451); tag dates as (convention",
+    "suggested_filename": "public/Photography/chapter_06/coptic-manuscript-show-distinctive-coptic-script-a.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/chapters/Chapter_06.md",
+    "line": 47,
+    "type": "MAP",
+    "raw": "[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]",
+    "context": "[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]",
+    "suggested_filename": "public/Photography/chapter_06/roman-egypt-alexandria-fayum-thebes-nile-valley-ma.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/chapters/Chapter_06.md",
+    "line": 72,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Serapeum / Temple of Philae — show pagan architecture with later Christian reuse]",
+    "context": "[IMAGE_PLACEHOLDER: Serapeum / Temple of Philae — show pagan architecture with later Christian reuse]",
+    "suggested_filename": "public/Photography/chapter_06/serapeum-temple-of-philae-show-pagan-architecture-.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/chapters/Chapter_06.md",
+    "line": 116,
+    "type": "MAP",
+    "raw": "[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's hermitage near Red Sea; show pilgrimage routes]",
+    "context": "[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's hermitage near Red Sea; show pilgrimage routes]",
+    "suggested_filename": "public/Photography/chapter_06/egyptian-desert-monasticism-nitria-scetis-kellia-a.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/chapters/Chapter_06.md",
+    "line": 139,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus (431), Chalcedon (451); tag dates as (conventional estimate)]",
+    "context": "[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus (431), Chalcedon (451); tag dates as (conventional estimate)]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/chapters/Chapter_06.md",
+    "line": 184,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Coptic manuscript — show distinctive Coptic script and art style]",
+    "context": "[IMAGE_PLACEHOLDER: Coptic manuscript — show distinctive Coptic script and art style]",
+    "suggested_filename": "public/Photography/chapter_06/coptic-manuscript-show-distinctive-coptic-script-a.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/sections/01_roman_annexation.md",
+    "line": 13,
+    "type": "MAP",
+    "raw": "[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]",
+    "context": "[MAP: Roman Egypt — Alexandria, Fayum, Thebes, Nile Valley; mark major ports, grain districts, and major monastic centers (Nitria, Kellia).]",
+    "suggested_filename": "public/Photography/chapter_06/roman-egypt-alexandria-fayum-thebes-nile-valley-ma.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/sections/02_alexandria_crossroads.md",
+    "line": 13,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Serapeum / Temple of Philae — show pagan architecture with later Christian reuse]",
+    "context": "[IMAGE_PLACEHOLDER: Serapeum / Temple of Philae — show pagan architecture with later Christian reuse]",
+    "suggested_filename": "public/Photography/chapter_06/serapeum-temple-of-philae-show-pagan-architecture-.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/sections/04_birth_of_monasticism.md",
+    "line": 15,
+    "type": "MAP",
+    "raw": "[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's hermitage near Red Sea; show pilgrimage routes]",
+    "context": "[MAP: Egyptian Desert Monasticism — Nitria, Scetis, Kellia, Antony's hermitage near Red Sea; show pilgrimage routes]",
+    "suggested_filename": "public/Photography/chapter_06/egyptian-desert-monasticism-nitria-scetis-kellia-a.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/sections/05_arian_controversy_nicaea.md",
+    "line": 15,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus (431), Chalcedon (451); tag dates as (conventional estimate)]",
+    "context": "[TIMELINE: Alexandrian theological events — Nicaea (325), Arian controversies, Council of Ephesus (431), Chalcedon (451); tag dates as (conventional estimate)]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_06/sections/07_byzantine_arab_rule.md",
+    "line": 15,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Coptic manuscript — show distinctive Coptic script and art style]",
+    "context": "[IMAGE_PLACEHOLDER: Coptic manuscript — show distinctive Coptic script and art style]",
+    "suggested_filename": "public/Photography/chapter_06/coptic-manuscript-show-distinctive-coptic-script-a.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 36,
+    "type": "MAP",
+    "raw": "[MAP: Aksum & Red Sea trade — show Aksum highland plateau, Adulis, Red Sea routes to South Arabia & India; show trade goods (gold, ivory, incense) and key sites (Adulis, Meroe link).]",
+    "context": "[MAP: Aksum & Red Sea trade — show Aksum highland plateau, Adulis, Red Sea routes to South Arabia & India; show trade goods (gold, ivory, incense) and key sites (Adulis, Meroe link).]",
+    "suggested_filename": "public/Photography/chapter_07/aksum-red-sea-trade-show-aksum-highland-plateau-ad.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 38,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Early Aksumite stela — description: a tall, carved granite obelisk, representing a multi-storied building, marking an elite tomb.]",
+    "context": "[IMAGE_PLACEHOLDER: Early Aksumite stela — description: a tall, carved granite obelisk, representing a multi-storied building, marking an elite tomb.]",
+    "suggested_filename": "public/Photography/chapter_07/early-aksumite-stela-description-a-tall-carved-gra.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 58,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Aksumite coin with Christian motif — description: A gold coin of King Ezana, showing his profile on one side and a prominent cross on the other, with the motto \"May this please the country.\"]",
+    "context": "n — excerpt placeholder (Geʽez/Greek translation required)] [IMAGE_PLACEHOLDER: Aksumite coin with Christian motif — description: A gold coin of King Ezana, showing his profile on one side and a prominent cross on the other, with the motto \"May this please the country.\"]",
+    "suggested_filename": "public/Photography/chapter_07/aksumite-coin-with-christian-motif-description-a-g.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 88,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Geʽez manuscript page — Psalter or lectionary sample description]",
+    "context": "[IMAGE_PLACEHOLDER: Geʽez manuscript page — Psalter or lectionary sample description]",
+    "suggested_filename": "public/Photography/chapter_07/geez-manuscript-page-psalter-or-lectionary-sample-.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 114,
+    "type": "MAP",
+    "raw": "[MAP: Kaleb’s Red Sea expedition routes — Aksum → Adulis → Himyar (Yemen); mark Abyssinian landing points and key sites like Zafar.]",
+    "context": "[MAP: Kaleb’s Red Sea expedition routes — Aksum → Adulis → Himyar (Yemen); mark Abyssinian landing points and key sites like Zafar.]",
+    "suggested_filename": "public/Photography/chapter_07/kalebs-red-sea-expedition-routes-aksum-adulis-himy.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 143,
+    "type": "MAP",
+    "raw": "[MAP: Highland monastic centers — show major early monasteries and Nine Saints’ foundations; label (e.g., Debre Damo, Lake Tana later sites).]",
+    "context": "[MAP: Highland monastic centers — show major early monasteries and Nine Saints’ foundations; label (e.g., Debre Damo, Lake Tana later sites).]",
+    "suggested_filename": "public/Photography/chapter_07/highland-monastic-centers-show-major-early-monaste.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/chapters/Chapter_07.md",
+    "line": 192,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: A highland church or rural liturgical scene — description: A depiction of a simple, rock-hewn church in the Ethiopian highlands, suggesting the endurance of faith in a more rural, isolated context.]",
+    "context": "[IMAGE_PLACEHOLDER: A highland church or rural liturgical scene — description: A depiction of a simple, rock-hewn church in the Ethiopian highlands, suggesting the endurance of faith in a more rural, isolated context.]",
+    "suggested_filename": "public/Photography/chapter_07/a-highland-church-or-rural-liturgical-scene-descri.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/01_aksumite_state.md",
+    "line": 19,
+    "type": "MAP",
+    "raw": "[MAP: Aksum & Red Sea trade — show Aksum highland plateau, Adulis, Red Sea routes to South Arabia & India; show trade goods (gold, ivory, incense) and key sites (Adulis, Meroe link).]",
+    "context": "[MAP: Aksum & Red Sea trade — show Aksum highland plateau, Adulis, Red Sea routes to South Arabia & India; show trade goods (gold, ivory, incense) and key sites (Adulis, Meroe link).]",
+    "suggested_filename": "public/Photography/chapter_07/aksum-red-sea-trade-show-aksum-highland-plateau-ad.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/01_aksumite_state.md",
+    "line": 21,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Early Aksumite stela — description: a tall, carved granite obelisk, representing a multi-storied building, marking an elite tomb.]",
+    "context": "[IMAGE_PLACEHOLDER: Early Aksumite stela — description: a tall, carved granite obelisk, representing a multi-storied building, marking an elite tomb.]",
+    "suggested_filename": "public/Photography/chapter_07/early-aksumite-stela-description-a-tall-carved-gra.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/02_christian_mission.md",
+    "line": 18,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Aksumite coin with Christian motif — description: A gold coin of King Ezana, showing his profile on one side and a prominent cross on the other, with the motto \"May this please the country.\"]",
+    "context": "n — excerpt placeholder (Geʽez/Greek translation required)] [IMAGE_PLACEHOLDER: Aksumite coin with Christian motif — description: A gold coin of King Ezana, showing his profile on one side and a prominent cross on the other, with the motto \"May this please the country.\"]",
+    "suggested_filename": "public/Photography/chapter_07/aksumite-coin-with-christian-motif-description-a-g.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/03_ecclesial_structures.md",
+    "line": 19,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Geʽez manuscript page — Psalter or lectionary sample description]",
+    "context": "[IMAGE_PLACEHOLDER: Geʽez manuscript page — Psalter or lectionary sample description]",
+    "suggested_filename": "public/Photography/chapter_07/geez-manuscript-page-psalter-or-lectionary-sample-.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/04_aksum_international.md",
+    "line": 21,
+    "type": "MAP",
+    "raw": "[MAP: Kaleb’s Red Sea expedition routes — Aksum → Adulis → Himyar (Yemen); mark Abyssinian landing points and key sites like Zafar.]",
+    "context": "[MAP: Kaleb’s Red Sea expedition routes — Aksum → Adulis → Himyar (Yemen); mark Abyssinian landing points and key sites like Zafar.]",
+    "suggested_filename": "public/Photography/chapter_07/kalebs-red-sea-expedition-routes-aksum-adulis-himy.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/05_monasticism_nine_saints.md",
+    "line": 19,
+    "type": "MAP",
+    "raw": "[MAP: Highland monastic centers — show major early monasteries and Nine Saints’ foundations; label (e.g., Debre Damo, Lake Tana later sites).]",
+    "context": "[MAP: Highland monastic centers — show major early monasteries and Nine Saints’ foundations; label (e.g., Debre Damo, Lake Tana later sites).]",
+    "suggested_filename": "public/Photography/chapter_07/highland-monastic-centers-show-major-early-monaste.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_07/sections/07_decline_of_aksum.md",
+    "line": 19,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: A highland church or rural liturgical scene — description: A depiction of a simple, rock-hewn church in the Ethiopian highlands, suggesting the endurance of faith in a more rural, isolated context.]",
+    "context": "[IMAGE_PLACEHOLDER: A highland church or rural liturgical scene — description: A depiction of a simple, rock-hewn church in the Ethiopian highlands, suggesting the endurance of faith in a more rural, isolated context.]",
+    "suggested_filename": "public/Photography/chapter_07/a-highland-church-or-rural-liturgical-scene-descri.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 41,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Bantu Expansion — rows: Conventional carbon-dating bands vs Biblical chronology bands; include key markers Urewe (c. 500 BC), Nok parallels, settlement horizons 300–800 AD.]",
+    "context": "[TIMELINE: Bantu Expansion — rows: Conventional carbon-dating bands vs Biblical chronology bands; include key markers Urewe (c. 500 BC), Nok parallels, settlement horizons 300–800 AD.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 58,
+    "type": "MAP",
+    "raw": "[MAP: Bantu Migration — Evolutionary Model — show Congo–Niger cradle, western & eastern streams to Great Lakes and Southern Africa; use dashed arrows for proposed spread.]",
+    "context": "[MAP: Bantu Migration — Evolutionary Model — show Congo–Niger cradle, western & eastern streams to Great Lakes and Southern Africa; use dashed arrows for proposed spread.]",
+    "suggested_filename": "public/Photography/chapter_08/bantu-migration-evolutionary-model-show-congoniger.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 66,
+    "type": "MAP",
+    "raw": "[MAP: Bantu Migration — Biblical–Historical Model — show Upper Nile / Ethiopian highlands origin hypothesis, south- and west-ward streams; label oral-tradition anchor points.]",
+    "context": "[MAP: Bantu Migration — Biblical–Historical Model — show Upper Nile / Ethiopian highlands origin hypothesis, south- and west-ward streams; label oral-tradition anchor points.]",
+    "suggested_filename": "public/Photography/chapter_08/bantu-migration-biblicalhistorical-model-show-uppe.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 92,
+    "type": "TABLE",
+    "raw": "[TABLE: Shared Bantu roots — ntu/ntu table — show example words and glosses across languages]",
+    "context": "[TABLE: Shared Bantu roots — ntu/ntu table — show example words and glosses across languages]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 109,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Urewe pottery shard — description and suggested filename chapter_08/images/urewe_shard.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Urewe pottery shard — description and suggested filename chapter_08/images/urewe_shard.jpg]",
+    "suggested_filename": "public/Photography/chapter_08/urewe-pottery-shard-description-and-suggested-file.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 124,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Nok terracotta sample — description and suggested filename chapter_08/images/nok_terracotta.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Nok terracotta sample — description and suggested filename chapter_08/images/nok_terracotta.jpg]",
+    "suggested_filename": "public/Photography/chapter_08/nok-terracotta-sample-description-and-suggested-fi.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/chapters/Chapter_08.md",
+    "line": 210,
+    "type": "SIDEBAR",
+    "raw": "[SIDEBAR: What Carbon Dating Can and Cannot Tell Us — short explanatory box for students.]",
+    "context": "[SIDEBAR: What Carbon Dating Can and Cannot Tell Us — short explanatory box for students.] Carbon-14 dating is a powerful tool that gives archaeologis",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/01_after_babel.md",
+    "line": 18,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Bantu Expansion — rows: Conventional carbon-dating bands vs Biblical chronology bands; include key markers Urewe (c. 500 BC), Nok parallels, settlement horizons 300–800 AD.]",
+    "context": "[TIMELINE: Bantu Expansion — rows: Conventional carbon-dating bands vs Biblical chronology bands; include key markers Urewe (c. 500 BC), Nok parallels, settlement horizons 300–800 AD.]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/02_two_maps_of_origin.md",
+    "line": 13,
+    "type": "MAP",
+    "raw": "[MAP: Bantu Migration — Evolutionary Model — show Congo–Niger cradle, western & eastern streams to Great Lakes and Southern Africa; use dashed arrows for proposed spread.]",
+    "context": "[MAP: Bantu Migration — Evolutionary Model — show Congo–Niger cradle, western & eastern streams to Great Lakes and Southern Africa; use dashed arrows for proposed spread.]",
+    "suggested_filename": "public/Photography/chapter_08/bantu-migration-evolutionary-model-show-congoniger.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/02_two_maps_of_origin.md",
+    "line": 21,
+    "type": "MAP",
+    "raw": "[MAP: Bantu Migration — Biblical–Historical Model — show Upper Nile / Ethiopian highlands origin hypothesis, south- and west-ward streams; label oral-tradition anchor points.]",
+    "context": "[MAP: Bantu Migration — Biblical–Historical Model — show Upper Nile / Ethiopian highlands origin hypothesis, south- and west-ward streams; label oral-tradition anchor points.]",
+    "suggested_filename": "public/Photography/chapter_08/bantu-migration-biblicalhistorical-model-show-uppe.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/03_linguistic_evidence.md",
+    "line": 15,
+    "type": "TABLE",
+    "raw": "[TABLE: Shared Bantu roots — ntu/ntu table — show example words and glosses across languages]",
+    "context": "[TABLE: Shared Bantu roots — ntu/ntu table — show example words and glosses across languages]",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/04_early_trailblazers.md",
+    "line": 13,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Urewe pottery shard — description and suggested filename chapter_08/images/urewe_shard.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Urewe pottery shard — description and suggested filename chapter_08/images/urewe_shard.jpg]",
+    "suggested_filename": "public/Photography/chapter_08/urewe-pottery-shard-description-and-suggested-file.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/04_early_trailblazers.md",
+    "line": 28,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Nok terracotta sample — description and suggested filename chapter_08/images/nok_terracotta.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Nok terracotta sample — description and suggested filename chapter_08/images/nok_terracotta.jpg]",
+    "suggested_filename": "public/Photography/chapter_08/nok-terracotta-sample-description-and-suggested-fi.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_08/sections/08_historical_horizon.md",
+    "line": 9,
+    "type": "SIDEBAR",
+    "raw": "[SIDEBAR: What Carbon Dating Can and Cannot Tell Us — short explanatory box for students.]",
+    "context": "[SIDEBAR: What Carbon Dating Can and Cannot Tell Us — short explanatory box for students.] Carbon-14 dating is a powerful tool that gives archaeologis",
+    "suggested_filename": "",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/ai_audit/ai_audit_report.md",
+    "line": 31,
+    "type": "MAP",
+    "raw": "[MAP: Ethiopia highlands & coastal shift — show Axum decline, inland centers (Lasta, Tigre), ports lost (Adulis), and key monastic sites (Debre Damo, Lake Hayq).]",
+    "context": "* `[MAP: Ethiopia highlands & coastal shift — show Axum decline, inland centers (Lasta, Tigre), ports lost (Adulis), and key monastic sites (Debre Damo, Lake Hayq).]` * **Suggested Filename:** `chapter_09/images/map_highland_re",
+    "suggested_filename": "public/Photography/chapter_09/ethiopia-highlands-coastal-shift-show-axum-decline.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/ai_audit/ai_audit_report.md",
+    "line": 33,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Lalibela rock-hewn churches — description and suggested filename chapter_09/images/lalibela_churches.jpg]",
+    "context": "* **Suggested Filename:** `chapter_09/images/map_highland_retreat.png` * `[IMAGE_PLACEHOLDER: Lalibela rock-hewn churches — description and suggested filename chapter_09/images/lalibela_chur",
+    "suggested_filename": "public/Photography/chapter_09/lalibela-rock-hewn-churches-description-and-sugges.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/ai_audit/ai_audit_report.md",
+    "line": 35,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Ethiopian manuscript page (psalter) — chapter_09/images/geez_manuscript.jpg]",
+    "context": "* **Suggested Filename:** `chapter_09/images/lalibela_churches.jpg` * `[IMAGE_PLACEHOLDER: Ethiopian manuscript page (psalter) — chapter_09/images/geez_manuscrip",
+    "suggested_filename": "public/Photography/chapter_09/ethiopian-manuscript-page-psalter-chapter09imagesg.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/chapters/Chapter_09.md",
+    "line": 35,
+    "type": "MAP",
+    "raw": "[MAP: Ethiopia highlands & coastal shift — show Axum decline, inland centers (Lasta, Tigre), ports lost (Adulis), and key monastic sites (Debre Damo, Lake Hayq).]",
+    "context": "[MAP: Ethiopia highlands & coastal shift — show Axum decline, inland centers (Lasta, Tigre), ports lost (Adulis), and key monastic sites (Debre Damo, Lake Hayq).]",
+    "suggested_filename": "public/Photography/chapter_09/ethiopia-highlands-coastal-shift-show-axum-decline.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/chapters/Chapter_09.md",
+    "line": 53,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Lalibela rock-hewn churches — description and suggested filename chapter_09/images/lalibela_churches.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Lalibela rock-hewn churches — description and suggested filename chapter_09/images/lalibela_churches.jpg]",
+    "suggested_filename": "public/Photography/chapter_09/lalibela-rock-hewn-churches-description-and-sugges.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/chapters/Chapter_09.md",
+    "line": 99,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Zagwe → Solomonic transition — c. 900–1300 AD; include Lalibela, Yekuno Amlak (1270), Amda Seyon (1314–1344), Zara Yaqob (1434–1468).]",
+    "context": "[TIMELINE: Zagwe → Solomonic transition — c. 900–1300 AD; include Lalibela, Yekuno Amlak (1270), Amda Seyon (1314–1344), Zara Yaqob (1434–1468).]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/chapters/Chapter_09.md",
+    "line": 129,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Ethiopian manuscript page (psalter) — chapter_09/images/geez_manuscript.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Ethiopian manuscript page (psalter) — chapter_09/images/geez_manuscript.jpg]",
+    "suggested_filename": "public/Photography/chapter_09/ethiopian-manuscript-page-psalter-chapter09imagesg.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/sections/01_twilight_of_axum.md",
+    "line": 13,
+    "type": "MAP",
+    "raw": "[MAP: Ethiopia highlands & coastal shift — show Axum decline, inland centers (Lasta, Tigre), ports lost (Adulis), and key monastic sites (Debre Damo, Lake Hayq).]",
+    "context": "[MAP: Ethiopia highlands & coastal shift — show Axum decline, inland centers (Lasta, Tigre), ports lost (Adulis), and key monastic sites (Debre Damo, Lake Hayq).]",
+    "suggested_filename": "public/Photography/chapter_09/ethiopia-highlands-coastal-shift-show-axum-decline.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/sections/02_rise_of_zagwe.md",
+    "line": 11,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Lalibela rock-hewn churches — description and suggested filename chapter_09/images/lalibela_churches.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Lalibela rock-hewn churches — description and suggested filename chapter_09/images/lalibela_churches.jpg]",
+    "suggested_filename": "public/Photography/chapter_09/lalibela-rock-hewn-churches-description-and-sugges.jpg",
+    "timeline_rendered": false
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/sections/04_isolation_and_resilience.md",
+    "line": 11,
+    "type": "TIMELINE",
+    "raw": "[TIMELINE: Zagwe → Solomonic transition — c. 900–1300 AD; include Lalibela, Yekuno Amlak (1270), Amda Seyon (1314–1344), Zara Yaqob (1434–1468).]",
+    "context": "[TIMELINE: Zagwe → Solomonic transition — c. 900–1300 AD; include Lalibela, Yekuno Amlak (1270), Amda Seyon (1314–1344), Zara Yaqob (1434–1468).]",
+    "suggested_filename": "",
+    "timeline_rendered": true
+  },
+  {
+    "file": "src/content/my-first-textbook/chapter_09/sections/05_wider_christian_world.md",
+    "line": 19,
+    "type": "IMAGE_PLACEHOLDER",
+    "raw": "[IMAGE_PLACEHOLDER: Ethiopian manuscript page (psalter) — chapter_09/images/geez_manuscript.jpg]",
+    "context": "[IMAGE_PLACEHOLDER: Ethiopian manuscript page (psalter) — chapter_09/images/geez_manuscript.jpg]",
+    "suggested_filename": "public/Photography/chapter_09/ethiopian-manuscript-page-psalter-chapter09imagesg.jpg",
+    "timeline_rendered": false
+  }
+]
