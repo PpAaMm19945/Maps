@@ -16,7 +16,14 @@ export const MapTitle = ({ title, onUpdate }) => {
 
 export const MapLegend = ({ features }) => {
     // Extract unique types
-    const types = [...new Set(features.map(f => f.properties.type))].filter(Boolean);
+    const typesSet = new Set();
+    for (const f of features) {
+        const type = f.properties.type;
+        if (type) {
+            typesSet.add(type);
+        }
+    }
+    const types = Array.from(typesSet);
 
     if (types.length === 0) return null;
 
