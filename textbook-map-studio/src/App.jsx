@@ -256,7 +256,7 @@ function App() {
     if (!pageToClone) return;
 
     const newPage = {
-      ...JSON.parse(JSON.stringify(pageToClone)),
+      ...structuredClone(pageToClone),
       id: Date.now(),
       title: pageToClone.title + ' (Copy)'
     };

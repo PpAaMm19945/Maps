@@ -40,7 +40,7 @@ const intersect = (r1, r2) => {
 
 export const optimizeLabels = (features) => {
     // Clone features to avoid mutating state directly
-    const optimized = JSON.parse(JSON.stringify(features));
+    const optimized = structuredClone(features);
 
     // Sort by importance? For now just random or input order
 
